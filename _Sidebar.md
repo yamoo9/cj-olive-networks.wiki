@@ -1,4 +1,4 @@
-# 목차
+## 목차
 
 - [반응형 웹이란?](https://github.com/yamoo9/cj-olive-networks/wiki)
 - [반응형 웹 디자인 적용에 대한 고찰](https://github.com/yamoo9/cj-olive-networks/wiki/%EB%B0%98%EC%9D%91%ED%98%95-%EC%9B%B9-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%A0%81%EC%9A%A9%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0)
