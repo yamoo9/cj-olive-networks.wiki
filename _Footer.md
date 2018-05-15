@@ -1,1 +1,1 @@
-반응형 웹 디자인 @ yamoo9
+반응형 웹 디자인 | 2018 &copy; [github.com/yamoo9](https://github.com/yamoo9)
