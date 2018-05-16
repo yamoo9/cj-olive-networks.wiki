@@ -14,7 +14,7 @@
 
 오늘날 많은 웹사이트는 많은 이미지와 비디오를 포함하는 미디어 파일을 사용 하므로 이러한 유형의 콘텐츠가 다른 화면 크기에 최적화되어 제공되어야 합니다. 일반적으로 CSS 스타일시트에 이미지 크기를 픽셀로 디자인(설계) 합니다. 하지만 픽셀 단위를 사용하는 것은 반응형 디자인에 적합하지 않습니다. 보다 적합한 디자인을 위해 반응형 웹 디자인에서는 미디어 유형에 `max-width` 속성을 적용해야 합니다. 미디어 파일이 컨테이너를 넘쳐나는 것을 막기위해 `max-width` 속성을 `100%`로 설정해야 합니다.
 
-<img src="http://yamoo9.github.io/cj-olive-networks/assets/rwd/responsive-media.gif" alt width="400">
+<img src="https://cdn.dribbble.com/users/973/screenshots/2796491/responsive-400.gif" alt width="400">
 
 ### 3. 미디어 쿼리(Media Queries)
 [CSS3 Media Queries](https://www.w3.org/TR/css3-mediaqueries/)를 사용하면 반응형 디자인을 보다 구체적으로 세분화하고 특정 화면 크기에 따라 적절하게 조정할 수 있습니다. 미디어 쿼리를 사용하여 화면 크기를 결정하고 CSS 스타일을 반영합니다.
@@ -28,6 +28,8 @@
 ```html
 <meta name="viewport" content="width=device-width; initial-scale=1">
 ```
+
+<img src="https://developers.google.com/search/mobile-sites/imgs/mobile-seo/viewport.png" alt width="400">
 
 <br>
 
