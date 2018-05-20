@@ -1,0 +1,1 @@
+![AWD vs RWD](http://yamoo9.github.io/cj-olive-networks/assets/rwd/awd-rwd.jpg)
